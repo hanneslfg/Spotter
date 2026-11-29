@@ -1,0 +1,29 @@
+# secrets — never commit (see CONTRACTS.md)
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+big-berlin-hack-*.md
+*hackathon*.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/runs/
+
+# node
+node_modules/
+.next/
+out/
+
+# swift / xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.build/
+
+# os
+.DS_Store
