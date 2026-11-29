@@ -1,0 +1,524 @@
+{
+  "visit_id": "demo",
+  "checklist_id": "example",
+  "updated_at": 1795944805000,
+  "items": {
+    "gen_intro": {
+      "type": "Description",
+      "label": "Walk around the house first. Capture the street view and note the building type.",
+      "block": "General",
+      "segment": "General: Building",
+      "options": [],
+      "visible": true,
+      "value": null,
+      "status": "not_applicable",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "gen_building_type": {
+      "type": "Radio",
+      "label": "Building type",
+      "block": "General",
+      "segment": "General: Building",
+      "options": ["Detached house", "Semi-detached house", "Terraced house", "Apartment building"],
+      "visible": true,
+      "value": "Detached house",
+      "status": "filled",
+      "confidence": 0.93,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "photo", "photo_id": "p_roof" },
+        { "type": "transcript", "segment_id": 2, "quote": "It's a detached house" }
+      ],
+      "note": null
+    },
+    "gen_build_year": {
+      "type": "Freetext",
+      "label": "Year of construction",
+      "block": "General",
+      "segment": "General: Building",
+      "options": [],
+      "visible": true,
+      "value": "1978",
+      "status": "filled",
+      "confidence": 0.86,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "transcript", "segment_id": 3, "quote": "built in seventy-eight" }
+      ],
+      "note": null
+    },
+    "gen_occupants": {
+      "type": "Freetext",
+      "label": "Number of occupants",
+      "block": "General",
+      "segment": "General: Building",
+      "options": [],
+      "visible": true,
+      "value": "4",
+      "status": "filled",
+      "confidence": 1,
+      "source": "human",
+      "locked": true,
+      "evidence": [
+        { "type": "transcript", "segment_id": 4, "quote": "We're four now, two kids" }
+      ],
+      "note": "Corrected by consultant (AI read 2)."
+    },
+    "pv_title": {
+      "type": "Title",
+      "label": "Roof",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": [],
+      "visible": true,
+      "value": null,
+      "status": "not_applicable",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "pv_roof_covering": {
+      "type": "Radio",
+      "label": "Roof covering",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": ["Concrete tile", "Clay tile", "Beaver tail", "Slate", "Corrugated fibre cement", "Metal sheet", "Bitumen"],
+      "visible": true,
+      "value": "Corrugated fibre cement",
+      "status": "filled",
+      "confidence": 0.88,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "photo", "photo_id": "p_roof" },
+        { "type": "transcript", "segment_id": 7, "quote": "Those are corrugated sheets on the roof" }
+      ],
+      "note": "Corrugated sheets on the main roof and the garage."
+    },
+    "pv_roof_shape": {
+      "type": "Radio",
+      "label": "Roof shape",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": ["Gable", "Hip", "Flat", "Mono-pitch", "Mansard"],
+      "visible": true,
+      "value": "Gable",
+      "status": "filled",
+      "confidence": 0.9,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_roof" }],
+      "note": null
+    },
+    "pv_roof_orientation": {
+      "type": "Radio",
+      "label": "Main roof orientation",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": ["South", "South-east", "South-west", "East-west", "North"],
+      "visible": true,
+      "value": "South-west",
+      "status": "needs_human",
+      "confidence": 0.48,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "transcript", "segment_id": 6, "quote": "The garden side gets sun all afternoon" }
+      ],
+      "note": "Inferred from \"afternoon sun\". Confirm with a compass."
+    },
+    "pv_roof_obstacles": {
+      "type": "Checkbox",
+      "label": "Roof obstacles",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": ["Chimney", "Skylight", "Dormer", "Satellite dish", "Vent pipe", "None"],
+      "visible": true,
+      "value": ["Chimney", "Satellite dish"],
+      "status": "filled",
+      "confidence": 0.84,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_roof" }],
+      "note": null
+    },
+    "pv_existing_system": {
+      "type": "Radio",
+      "label": "Existing system on site",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": ["None", "PV", "Solar thermal", "Wallbox"],
+      "visible": true,
+      "value": null,
+      "status": "missing",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "pv_existing_system_details": {
+      "type": "Freetext",
+      "label": "Existing system details (kWp, year)",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": [],
+      "visible": false,
+      "value": null,
+      "status": "missing",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "pv_roof_photo": {
+      "type": "Image",
+      "label": "Photo: roof, all faces",
+      "block": "PV",
+      "segment": "PV: Roof planning",
+      "options": [],
+      "visible": true,
+      "value": ["p_roof"],
+      "status": "filled",
+      "confidence": 0.95,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_roof" }],
+      "note": null
+    },
+    "el_meter_photo": {
+      "type": "Image",
+      "label": "Photo: meter cabinet, door open",
+      "block": "Electrical",
+      "segment": "Electrical: Meter cabinet",
+      "options": [],
+      "visible": true,
+      "value": ["p_meter"],
+      "status": "filled",
+      "confidence": 0.91,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_meter" }],
+      "note": null
+    },
+    "el_meter_cabinet": {
+      "type": "Radio",
+      "label": "Meter cabinet condition",
+      "block": "Electrical",
+      "segment": "Electrical: Meter cabinet",
+      "options": ["Modern, DIN rail", "Old, wooden board", "Old, screw-in fuses", "Unknown"],
+      "visible": true,
+      "value": "Old, wooden board",
+      "status": "filled",
+      "confidence": 0.9,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "photo", "photo_id": "p_meter" },
+        { "type": "transcript", "segment_id": 9, "quote": "The fuse box is from when we moved in, maybe older" }
+      ],
+      "note": null
+    },
+    "el_free_meter_space": {
+      "type": "Radio",
+      "label": "Free space for a second meter",
+      "block": "Electrical",
+      "segment": "Electrical: Meter cabinet",
+      "options": ["Yes", "No"],
+      "visible": true,
+      "value": "No",
+      "status": "filled",
+      "confidence": 0.74,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_meter" }],
+      "note": null
+    },
+    "el_main_fuse": {
+      "type": "Freetext",
+      "label": "Main fuse rating (A)",
+      "block": "Electrical",
+      "segment": "Electrical: Meter cabinet",
+      "options": [],
+      "visible": true,
+      "value": null,
+      "status": "missing",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "el_house_connection_photo": {
+      "type": "Image",
+      "label": "Photo: house connection box",
+      "block": "Electrical",
+      "segment": "Electrical: House connection",
+      "options": [],
+      "visible": true,
+      "value": null,
+      "status": "missing",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "hp_heating_system": {
+      "type": "Radio",
+      "label": "Current heating system",
+      "block": "Heat pump",
+      "segment": "Heat pump: Heating and hot water",
+      "options": ["Gas boiler", "Oil boiler", "Electric storage heaters", "District heating", "Heat pump"],
+      "visible": true,
+      "value": "Oil boiler",
+      "status": "filled",
+      "confidence": 0.95,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "photo", "photo_id": "p_boiler" },
+        { "type": "transcript", "segment_id": 11, "quote": "Heating is oil, the oil tank is in the basement" }
+      ],
+      "note": null
+    },
+    "hp_hot_water": {
+      "type": "Radio",
+      "label": "Hot water preparation",
+      "block": "Heat pump",
+      "segment": "Heat pump: Heating and hot water",
+      "options": ["Hot water tank", "Instantaneous water heater", "Combi boiler", "Unknown"],
+      "visible": true,
+      "value": "Hot water tank",
+      "status": "conflict",
+      "confidence": 0.62,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "photo", "photo_id": "p_boiler", "value": "Hot water tank" },
+        { "type": "transcript", "segment_id": 12, "quote": "just a small heater under the sink", "value": "Instantaneous water heater" }
+      ],
+      "note": "Homeowner mentions an instantaneous heater, photo shows a tank."
+    },
+    "hp_boiler_photo": {
+      "type": "Image",
+      "label": "Photo: boiler room",
+      "block": "Heat pump",
+      "segment": "Heat pump: Heating and hot water",
+      "options": [],
+      "visible": true,
+      "value": ["p_boiler"],
+      "status": "filled",
+      "confidence": 0.93,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_boiler" }],
+      "note": null
+    },
+    "hp_heated_area": {
+      "type": "Freetext",
+      "label": "Heated living area (m²)",
+      "block": "Heat pump",
+      "segment": "Heat pump: Heating and hot water",
+      "options": [],
+      "visible": true,
+      "value": "165",
+      "status": "filled",
+      "confidence": 0.78,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "transcript", "segment_id": 13, "quote": "about a hundred sixty-five square metres" }
+      ],
+      "note": null
+    },
+    "hp_outdoor_location": {
+      "type": "Freetext",
+      "label": "Planned outdoor unit location",
+      "block": "Heat pump",
+      "segment": "Heat pump: Outdoor unit",
+      "options": [],
+      "visible": true,
+      "value": "Behind the garage, north-east corner",
+      "status": "needs_human",
+      "confidence": 0.55,
+      "source": "ai",
+      "locked": false,
+      "evidence": [
+        { "type": "transcript", "segment_id": 15, "quote": "Maybe behind the garage, in the north-east corner?" }
+      ],
+      "note": "Homeowner phrased it as a question."
+    },
+    "hp_neighbour_distance": {
+      "type": "Radio",
+      "label": "Distance to neighbouring property",
+      "block": "Heat pump",
+      "segment": "Heat pump: Outdoor unit",
+      "options": ["< 3 m", "3–5 m", "> 5 m"],
+      "visible": true,
+      "value": null,
+      "status": "missing",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    },
+    "hp_outdoor_photo": {
+      "type": "Image",
+      "label": "Photo: outdoor unit location",
+      "block": "Heat pump",
+      "segment": "Heat pump: Outdoor unit",
+      "options": [],
+      "visible": true,
+      "value": ["p_garden"],
+      "status": "needs_human",
+      "confidence": 0.4,
+      "source": "ai",
+      "locked": false,
+      "evidence": [{ "type": "photo", "photo_id": "p_garden" }],
+      "note": "Photo is blurry. Retake."
+    },
+    "ho_signature": {
+      "type": "Signature",
+      "label": "Homeowner signature",
+      "block": "Handover",
+      "segment": "Handover: Sign-off",
+      "options": [],
+      "visible": true,
+      "value": null,
+      "status": "needs_human",
+      "confidence": 0,
+      "source": "ai",
+      "locked": false,
+      "evidence": [],
+      "note": null
+    }
+  },
+  "photos": {
+    "p_roof": {
+      "url": "/fixtures/photos/p_roof.jpg",
+      "source": "glasses",
+      "ts": 1795944645000,
+      "category": "roof",
+      "slot": "pv_roof_photo",
+      "quality": { "blur": false, "reflection": false, "finger": false, "ok": true },
+      "description": "Gable roof with corrugated fibre cement sheets, chimney and satellite dish"
+    },
+    "p_meter": {
+      "url": "/fixtures/photos/p_meter.jpg",
+      "source": "glasses",
+      "ts": 1795944690000,
+      "category": "meter_cabinet",
+      "slot": "el_meter_photo",
+      "quality": { "blur": false, "reflection": false, "finger": false, "ok": true },
+      "description": "Old meter cabinet, wooden board, screw-in fuses"
+    },
+    "p_boiler": {
+      "url": "/fixtures/photos/p_boiler.jpg",
+      "source": "phone",
+      "ts": 1795944740000,
+      "category": "boiler_room",
+      "slot": "hp_boiler_photo",
+      "quality": { "blur": false, "reflection": false, "finger": false, "ok": true },
+      "description": "Oil boiler with a 300 l hot water tank next to it"
+    },
+    "p_garden": {
+      "url": "/fixtures/photos/p_garden.jpg",
+      "source": "glasses",
+      "ts": 1795944800000,
+      "category": "outdoor_unit_location",
+      "slot": "hp_outdoor_photo",
+      "quality": { "blur": true, "reflection": false, "finger": false, "ok": false },
+      "description": "Garden behind the garage, motion blur"
+    }
+  },
+  "transcript": [
+    { "id": 1, "speaker": "consultant", "start_ms": 0, "end_ms": 4200, "text": "Morning! I'm Jonas from the solar team, thanks for having me." },
+    { "id": 2, "speaker": "homeowner", "start_ms": 4800, "end_ms": 9100, "text": "Sure, come in. It's a detached house, we've been here since 2004." },
+    { "id": 3, "speaker": "homeowner", "start_ms": 9800, "end_ms": 14500, "text": "The house itself was built in seventy-eight." },
+    { "id": 4, "speaker": "homeowner", "start_ms": 15200, "end_ms": 19800, "text": "We're four now, two kids, so we use a lot of hot water." },
+    { "id": 5, "speaker": "consultant", "start_ms": 22000, "end_ms": 26400, "text": "Let's start outside with the roof." },
+    { "id": 6, "speaker": "homeowner", "start_ms": 27000, "end_ms": 32100, "text": "The garden side gets sun all afternoon, that's why we thought of solar." },
+    { "id": 7, "speaker": "consultant", "start_ms": 41000, "end_ms": 45800, "text": "Those are corrugated sheets on the roof, do you know when they were put on?" },
+    { "id": 8, "speaker": "homeowner", "start_ms": 46300, "end_ms": 50200, "text": "No idea, they were there when we bought it." },
+    { "id": 9, "speaker": "homeowner", "start_ms": 78000, "end_ms": 82600, "text": "The fuse box is from when we moved in, maybe older." },
+    { "id": 10, "speaker": "consultant", "start_ms": 84000, "end_ms": 88300, "text": "Okay, I'll open it and take a picture." },
+    { "id": 11, "speaker": "homeowner", "start_ms": 121000, "end_ms": 126800, "text": "Heating is oil, the oil tank is in the basement, about three thousand litres." },
+    { "id": 12, "speaker": "homeowner", "start_ms": 131000, "end_ms": 135600, "text": "For hot water it's just a small heater under the sink." },
+    { "id": 13, "speaker": "homeowner", "start_ms": 142000, "end_ms": 147200, "text": "Living space is about a hundred sixty-five square metres." },
+    { "id": 14, "speaker": "consultant", "start_ms": 160000, "end_ms": 164500, "text": "Where would you like the outdoor unit?" },
+    { "id": 15, "speaker": "homeowner", "start_ms": 165000, "end_ms": 170300, "text": "Maybe behind the garage, in the north-east corner?" }
+  ],
+  "flags": [
+    {
+      "id": "f3",
+      "level": "medium",
+      "kind": "conflict",
+      "item_id": "hp_hot_water",
+      "text": "Hot water: homeowner says instantaneous heater, photo shows a tank.",
+      "sources": []
+    },
+    {
+      "id": "f1",
+      "level": "high",
+      "kind": "overlooked",
+      "item_id": "pv_roof_covering",
+      "text": "Possible asbestos roof: corrugated fibre cement, house built 1978. Test a sample before mounting.",
+      "sources": [
+        { "title": "BAuA: TRGS 519, asbestos demolition and maintenance work", "url": "https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-519" },
+        { "title": "Umweltbundesamt: Asbestos", "url": "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/chemische-stoffe/asbest" }
+      ]
+    },
+    {
+      "id": "f4",
+      "level": "low",
+      "kind": "quality",
+      "item_id": "hp_outdoor_photo",
+      "text": "Retake: outdoor unit photo is blurry.",
+      "sources": []
+    },
+    {
+      "id": "f2",
+      "level": "high",
+      "kind": "overlooked",
+      "item_id": "el_meter_cabinet",
+      "text": "Meter cabinet replacement likely: wooden board, screw-in fuses, no free meter space.",
+      "sources": [
+        { "title": "VDE FNN: VDE-AR-N 4100, low-voltage connection rules", "url": "https://www.vde.com/de/fnn/arbeitsgebiete/tar/tar-niederspannung" }
+      ]
+    },
+    {
+      "id": "f5",
+      "level": "medium",
+      "kind": "missing",
+      "item_id": "el_house_connection_photo",
+      "text": "Ask for a photo of the house connection box.",
+      "sources": []
+    }
+  ],
+  "events": [
+    { "ts": 1795944605000, "text": "Visit started, glasses connected" },
+    { "ts": 1795944645000, "text": "Captured roof photo" },
+    { "ts": 1795944650000, "text": "Roof covering: Corrugated fibre cement (88%)" },
+    { "ts": 1795944651000, "text": "Flag: possible asbestos roof" },
+    { "ts": 1795944690000, "text": "Captured meter cabinet" },
+    { "ts": 1795944695000, "text": "Flag: meter cabinet replacement likely" },
+    { "ts": 1795944697000, "text": "Said: \"Old cabinet. Open it, I need the main fuse rating.\"" },
+    { "ts": 1795944740000, "text": "Phone photo: boiler room" },
+    { "ts": 1795944750000, "text": "Conflict: hot water, photo vs. transcript" },
+    { "ts": 1795944775000, "text": "Consultant edited: Number of occupants" },
+    { "ts": 1795944800000, "text": "Captured outdoor unit location (blurry)" },
+    { "ts": 1795944805000, "text": "Said: \"Outdoor photo is blurry. Hold still and take it again.\"" }
+  ],
+  "last_say": { "ts": 1795944805000, "text": "Outdoor photo is blurry. Hold still and take it again." }
+}
