@@ -1,0 +1,3 @@
+// Shared build settings. Supabase.xcconfig is git-ignored and holds the project host + publishable key;
+// copy Supabase.xcconfig.example to create it. Without it the app works, just without the Supabase features.
+#include? "Supabase.xcconfig"
