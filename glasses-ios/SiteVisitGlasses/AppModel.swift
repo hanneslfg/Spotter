@@ -58,7 +58,7 @@ final class AppModel {
     let defaults = UserDefaults.standard
     backendURL = defaults.string(forKey: "backendURL") ?? "http://192.168.1.10:8000"
     visitId = defaults.string(forKey: "visitId") ?? "v1"
-    userName = defaults.string(forKey: "userName") ?? "Amil"
+    userName = defaults.string(forKey: "userName") ?? "Hannes"
     // A photo picked in the app wins; otherwise the bundled Higgsfield-generated avatar.
     profileImage =
       (try? Data(contentsOf: Self.profileURL)).flatMap(UIImage.init(data:))

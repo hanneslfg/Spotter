@@ -27,7 +27,7 @@ in the glasses speakers. Message formats: `CONTRACTS.md` §1–2.
 
 ## Tools on the home screen
 
-- **Profile:** tap the avatar to pick a photo; the name ("Hello Amil") is in Settings. "Site Visit" plus the visit clock sits under it.
+- **Profile:** tap the avatar to pick a photo; the name ("Hello Hannes") is in Settings. "Site Visit" plus the visit clock sits under it.
 - **Checklist:** done/total, flags, and what's still missing. It reads the same checklist `state` the dashboard gets, read-only, from `/ws/dashboard/{visit_id}` (CONTRACTS.md §3–4).
 - **Photos:** every photo sent this visit (memory only), labelled by the capture `reason`.
 - **Repeat last:** replays the last "say" in the glasses.
