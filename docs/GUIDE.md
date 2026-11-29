@@ -137,17 +137,17 @@ and (with the eye button on) the list scrolls to the change.
 You need: a Mac, Node 20 or newer, Chrome, Git. For the glasses app also Xcode and an iPhone.
 
 ```bash
-git clone https://github.com/amilkourd/site-visit-copilot.git
-cd site-visit-copilot
+git clone https://github.com/hanneslfg/Spotter.git
+cd Spotter
 git switch dashboard
 cd dashboard
 npm install
 ```
 
-The repo is private: ask Amil to add your GitHub account first.
+The repo is public, so no invite is needed.
 
 **Cloud (optional, for test 2):** create `dashboard/.env.local` with these two lines. The key is the project's
-*publishable* key (read-only); ask Amil or copy it from Supabase → project `site-visit-copilot` → Project
+*publishable* key (read-only); copy it from Supabase → project `site-visit-copilot` → Project
 Settings → API Keys. Never commit this file (it's already ignored).
 
 ```bash
@@ -205,7 +205,7 @@ the end).
    - [ ] Under **Recent** you see "Müller residence, Berlin-Pankow" with 59%
 3. Click it (it opens `/visit/mueller-pankow`). No backend is running, that's expected.
    - [ ] Same visit as test 1, top left of the centre card says **Live**
-4. Make a live change in Supabase (you need access to the tabl organisation; ask Amil for an invite). Supabase →
+4. Make a live change in Supabase (you need access to the tabl organisation). Supabase →
    project `site-visit-copilot` → SQL Editor, run:
 
    ```sql
@@ -234,7 +234,7 @@ the end).
 1. Open a second terminal:
 
    ```bash
-   cd site-visit-copilot/dashboard
+   cd Spotter/dashboard
    PORT=8010 npm run mock
    ```
 
@@ -301,7 +301,7 @@ open **Live**, **Start live**, then scan the QR code with the phone.
 The app lives on the `glasses` branch. Check it out next to the dashboard:
 
 ```bash
-cd site-visit-copilot
+cd Spotter
 git worktree add ../svc-glasses glasses
 open ../svc-glasses/glasses-ios/SiteVisitGlasses.xcodeproj
 ```
