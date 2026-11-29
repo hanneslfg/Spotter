@@ -1,6 +1,6 @@
 # Site Visit Copilot — contracts
 
-Every Claude Code session reads this file first. Don't change a contract without telling the other sessions.
+The shared spec for every part of the system. Read it first, and agree on any contract change with the other parts before making it.
 
 ## Repo layout
 
